@@ -1,0 +1,49 @@
+{
+  "diseases": {
+    "fever": {
+      "title": "BUKHAR (FEVER)",
+      "desc": "Bukhar tab hota hai jab aapka shareer kisi chote infection ya virus se lad raha hota hai.",
+      "remedies": [
+        "KHOOB PAANI AUR LIQUIDS PIJIYE: Shareer me paani ki kami bilkul nahi honi chahiye. Aap normal saaf paani ke sath-sath garm soup, nariyal paani, ya ORS ghol thoda-thoda karke poore din pijiye.",
+        "GEELE KAPDE SE MAATHE PAR PATTI KAREIN: Ek saaf kapda lein, use normal paani me bhigo kar achi tarah nichod lein. Is kapde ko maathe par, gale par aur bagal me rakhein.",
+        "SHAREER KO POORA AARAM DEIN: Jab tak bukhar theek na ho jaye, chupchaap bed par aaram karein.",
+        "HALKE AUR DHEELE KAPDE PEHNEIN: Halke kapde pehne se shareer ki andaruni garmi aasani se hawa me nikal jati hai."
+      ],
+      "stage1Question": "Aapko bukhar kitne dino se hai, aur kya pichle 2-3 dino se halat progressive hai?",
+      "stage2Alert": "🛑 ZAROORI SOOCHNA: Aapne bataya ki ye pareshani kuch dino se lagatar hai, yeh bilkul achi baat nahi hai.",
+      "stage2Question": "Kya aapko bukhar ke sath thand (chills), kapkapi ya shareer par laal daane (rashes) bhi mehsoos ho rahe hain?",
+      "stage3CriticalAlert": "🚨 HIGH ALERT STATUS: Aapko lagatar bukhar ke sath advanced symptoms (thand/kapkapi) hain. Yeh kisi underlying infection ka bada sanket ho sakta hai. Kripya aap bina deri kiye hospital ke General Medicine Vibhaag me dikhayein.",
+      "doctorUnit": "General Medicine & Infectious Diseases Department"
+    },
+    "headache": {
+      "title": "SIR DARD (HEADACHE)",
+      "desc": "Sir dard tension, neend puri na hone, paani kam peene, ya mobile-laptop ka zyada use karne se ho sakta hai.",
+      "remedies": [
+        "SHAANT AUR ANDHERE KAMRE ME AARAM KAREIN: Sir dard hote hi turant kisi aise kamre me chale jayein jahan andhera ho aur bilkul shor na ho.",
+        "MOBILE AUR LAPTOP SCREEN BILKUL BAND KAREIN: Mobile phone, laptop, computer aur TV dekhna turant rok dein.",
+        "EK BADA GLASS PAANI PIJIYE: Bohot baar shareer me paani ki kami hone ki wajah se sir dard shuru ho jata hai.",
+        "THANDE KAPDE SE SEK KAREIN: Thande paani me kapda bhigo kar maathe aur gardan ke piche 10 minute tak rakhein."
+      ],
+      "stage1Question": "Kya ye dard sir ke ek taraf (one side) ho raha hai ya poore sir me distributed hai?",
+      "stage2Alert": "🛑 ZAROORI SOOCHNA: Lagatar cephalic pressure banna theek nahi hai.",
+      "stage2Question": "Kya is sir dard ke sath aapko ulti (vomiting) aane jaisa lag raha hai ya roshni/shor se dard bohot zyada badh raha hai?",
+      "stage3CriticalAlert": "🚨 HIGH ALERT STATUS: Sir dard ke sath vomiting sensation ya sensory triggers banna migraine ya neurological stress dikhata hai. Kripya aap bina deri kiye hospital ke Neurology Vibhaag me test karwayein.",
+      "doctorUnit": "Neurology & Brain Sciences Clinic"
+    },
+    "stomach": {
+      "title": "PET DARD (STOMACH PAIN)",
+      "desc": "Pet dard galat khana khane, gas, acidity ya hazma kharab hone ki wajah se ho sakta hai.",
+      "remedies": [
+        "SIRF HALKA GHARELU KHANA KHAAYEIN: Tala-bhuna, masaaledar, oily aur baahar ka fast food khana ekdum band kar dein.",
+        "GARM ADRAK KA PAANI PIJIYE: Ek cup paani me thoda sa adrak koot kar ubaal lein aur dheere-dheere chai ki tarah pijiye.",
+        "KHANE KE TURANT BAAD MAT LETEIN: Khana khane ya paani peene ke turant baad bed par sidhe mat letein.",
+        "PET PAR GARM SEK KAREIN: Garm paani ki thaili ya garm kapde se pet ke upar halki sek karein."
+      ],
+      "stage1Question": "Kya ye dard khana khane ke baad achanak shuru hua hai?",
+      "stage2Alert": "🛑 ZAROORI SOOCHNA: Abdominal cramps ko ignore karna theek nahi hai.",
+      "stage2Question": "Kya aapko pet dard ke sath loose motions (dast), baar-baar ulti, ya urine karne me jalan ho rahi hai?",
+      "stage3CriticalAlert": "🚨 HIGH ALERT STATUS: Gastric region me continuously acute pain aur matches hona indication ho sakta hai severe infection ka. Kripya Gastroenterology specialist se turant contact karein.",
+      "doctorUnit": "Gastroenterology & Clinical Hepatology Department"
+    }
+  }
+}

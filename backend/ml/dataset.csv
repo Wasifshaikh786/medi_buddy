@@ -1,0 +1,293 @@
+text,category
+
+"I have headache",headache
+"my head hurts badly",headache
+"severe headache",headache
+"head pain",headache
+"pain in my head",headache
+"continuous headache",headache
+"headache since morning",headache
+"headache after screen time",headache
+"strong headache",headache
+"headache and weakness",headache
+
+"I have migraine",migraine
+"migraine attack",migraine
+"pain on one side of head",migraine
+"light increases headache",migraine
+"I have migraine",migraine
+"migraine attack",migraine
+"pain on one side of head",migraine
+"light hurts my eyes and head",migraine
+"severe migraine pain",migraine
+"head throbbing",migraine
+"migraine since morning",migraine
+"sensitive to light",migraine
+
+"I have fever",fever
+"high fever",fever
+"running fever",fever
+"fever since morning",fever
+"body is hot",fever
+"temperature is high",fever
+"mild fever",fever
+"fever with weakness",fever
+
+"I have cold",cold_cough
+"cold and cough",cold_cough
+"runny nose",cold_cough
+"sneezing and cough",cold_cough
+"blocked nose",cold_cough
+"throat infection",cold_cough
+"coughing continuously",cold_cough
+"cold symptoms",cold_cough
+
+"I have chest pain",chest_pain
+"heart side pain",chest_pain
+"chest pressure",chest_pain
+"pain near heart",chest_pain
+"burning chest pain",chest_pain
+"chest discomfort",chest_pain
+"pain while breathing",chest_pain
+"sharp chest pain",chest_pain
+
+"I have leg pain",leg_pain
+"leg muscle pain",leg_pain
+"pain while walking",leg_pain
+"left leg pain",leg_pain
+"right leg pain",leg_pain
+"leg weakness",leg_pain
+"pain in both legs",leg_pain
+"leg cramp",leg_pain
+
+"I have back pain",back_pain
+"upper back pain",back_pain
+"back muscle pain",back_pain
+"back hurts",back_pain
+"pain in my back",back_pain
+"severe back pain",back_pain
+"spinal pain",back_pain
+"back pain while sitting",back_pain
+
+"I have neck pain",neck_pain
+"stiff neck",neck_pain
+"cannot move neck",neck_pain
+"neck muscle pain",neck_pain
+"neck strain",neck_pain
+"pain in neck area",neck_pain
+"severe neck pain",neck_pain
+"neck injury pain",neck_pain
+
+"I have stomach pain",stomach
+"stomach ache",stomach
+"pain after eating",stomach
+"gastric pain",stomach
+"abdominal cramps",stomach
+"pain in abdomen",stomach
+"stomach discomfort",stomach
+"belly pain",stomach
+
+"I have asthma",asthma
+"difficulty breathing",asthma
+"wheezing",asthma
+"short breath",asthma
+"breathing attack",asthma
+"chest tightness",asthma
+"lung breathing issue",asthma
+"asthma symptoms",asthma
+
+"I have diabetes",diabetes
+"high glucose level",diabetes
+"sugar level is high",diabetes
+"frequent thirst",diabetes
+"diabetic symptoms",diabetes
+"high sugar",diabetes
+"blood sugar issue",diabetes
+"constant urination",diabetes
+
+"I have anxiety",anxiety
+"feeling nervous",anxiety
+"panic feeling",anxiety
+"constant worry",anxiety
+"anxious thoughts",anxiety
+"fear without reason",anxiety
+"mental anxiety",anxiety
+"panic symptoms",anxiety
+
+"I have depression",depression
+"always feeling sad",depression
+"no interest in life",depression
+"low mood",depression
+"hopeless feeling",depression
+"emotionally down",depression
+"depressed mood",depression
+"loss of motivation",depression
+
+"I have fever",fever
+"high fever",fever
+"running fever",fever
+"fever since morning",fever
+"body is hot",fever
+"temperature is high",fever
+"mild fever",fever
+"fever with weakness",fever
+
+"I have cold",cold_cough
+"cold and cough",cold_cough
+"runny nose",cold_cough
+"sneezing and cough",cold_cough
+"blocked nose",cold_cough
+"throat infection",cold_cough
+"coughing continuously",cold_cough
+"cold symptoms",cold_cough
+
+"I have chest pain",chest_pain
+"heart side pain",chest_pain
+"chest pressure",chest_pain
+"pain near heart",chest_pain
+"burning chest pain",chest_pain
+"chest discomfort",chest_pain
+"pain while breathing",chest_pain
+"sharp chest pain",chest_pain
+
+"I have leg pain",leg_pain
+"leg muscle pain",leg_pain
+"pain while walking",leg_pain
+"left leg pain",leg_pain
+"right leg pain",leg_pain
+"leg weakness",leg_pain
+"pain in both legs",leg_pain
+"leg cramp",leg_pain
+
+"I have back pain",back_pain
+"upper back pain",back_pain
+"back muscle pain",back_pain
+"back hurts",back_pain
+"pain in my back",back_pain
+"severe back pain",back_pain
+"spinal pain",back_pain
+"back pain while sitting",back_pain
+
+"I have neck pain",neck_pain
+"stiff neck",neck_pain
+"cannot move neck",neck_pain
+"neck muscle pain",neck_pain
+"neck strain",neck_pain
+"pain in neck area",neck_pain
+"severe neck pain",neck_pain
+"neck injury pain",neck_pain
+
+"I have stomach pain",stomach
+"stomach ache",stomach
+"pain after eating",stomach
+"gastric pain",stomach
+"abdominal cramps",stomach
+"pain in abdomen",stomach
+"stomach discomfort",stomach
+"belly pain",stomach
+
+"I have asthma",asthma
+"difficulty breathing",asthma
+"wheezing",asthma
+"short breath",asthma
+"breathing attack",asthma
+"chest tightness",asthma
+"lung breathing issue",asthma
+"asthma symptoms",asthma
+
+"I have diabetes",diabetes
+"high glucose level",diabetes
+"sugar level is high",diabetes
+"frequent thirst",diabetes
+"diabetic symptoms",diabetes
+"high sugar",diabetes
+"blood sugar issue",diabetes
+"constant urination",diabetes
+
+"I have anxiety",anxiety
+"feeling nervous",anxiety
+"panic feeling",anxiety
+"constant worry",anxiety
+"anxious thoughts",anxiety
+"fear without reason",anxiety
+"mental anxiety",anxiety
+"panic symptoms",anxiety
+
+"I have depression",depression
+"always feeling sad",depression
+"no interest in life",depression
+"low mood",depression
+"hopeless feeling",depression
+"emotionally down",depression
+"depressed mood",depression
+"loss of motivation",depression
+
+"I have skin rash",skin
+"red rashes on my skin",skin
+"itchy skin rash",skin
+"skin allergy with rash",skin
+"red spots on body",skin
+"small red bumps on skin",skin
+
+"I have pimples",skin
+"face full of pimples",skin
+"acne on face",skin
+"many acne spots",skin
+"pimple breakout on face",skin
+"painful pimples on cheek",skin
+"oily skin with acne",skin
+
+"skin itching",skin
+"itching all over body",skin
+"khujli ho rahi hai",skin
+"skin irritation",skin
+"burning sensation on skin",skin
+
+"dry skin problem",skin
+"skin is very dry",skin
+"cracked skin",skin
+"flaky skin",skin
+
+"black spots on skin",skin
+"dark patches on skin",skin
+"skin pigmentation problem",skin
+
+"fungal infection on skin",skin
+"ringworm infection",skin
+"white patches on skin",skin
+"skin infection",skin
+
+"eczema symptoms",skin
+"red itchy patches",skin
+"swollen skin rash",skin
+
+symptom,disease
+vomiting,vomiting
+i have vomiting,vomiting
+throwing up,vomiting
+continuous vomiting,vomiting
+vomiting after food,vomiting
+feeling like vomiting,vomiting
+nausea and vomiting,vomiting
+
+symptom,disease
+wound,wound
+i have a wound,wound
+open wound,wound
+deep wound,wound
+cut on skin,wound
+skin cut,wound
+bleeding wound,wound
+infected wound,wound
+swollen wound,wound
+painful wound,wound
+injury on skin,wound
+minor injury,wound
+major injury,wound
+scratch on skin,wound
+skin injury,wound
+cut and bleeding,wound
+wound infection,wound
+pus in wound,wound
+red wound,wound
+healing wound,wound

@@ -1,0 +1,153 @@
+{
+  "greetings": {
+    "hello": [
+      "hi", "hello", "hey", "hii", "hiii", "good morning", "good afternoon", "good evening"
+    ],
+    "identity": [
+      "who are you", "tum kon ho", "tera naam kya hai", "introduce yourself"
+    ],
+    "bye": [
+      "bye", "goodbye", "tata", "see you", "exit", "quit"
+    ],
+    "thanks": [
+      "thanks", "thank you", "shukriya", "ok", "okay", "fine", "cool"
+    ]
+  },
+  "medicalKeywords": [
+    "pain", "fever", "sick", "doctor", "medicine", "hurt", "cough", "ache", "blood", "sugar", "pressure", "stomach", "head", "skin", "rash", "pimple", "itching", "anxiety", "stress", "saans", "dard", "bukhar", "ulti", "loose", "sugar", "bp", "who are you", "tum kon ho", "hi", "hello", "hey", "bye", "thanks", "ok"
+  ],
+  "diseases": {
+    "fever": {
+      "title": "Fever Consultation",
+      "keywords": ["fever", "fevr", "fievr", "feverr", "bukhar", "bukhr", "bukhar hai", "body hot", "badan garm", "temperature high", "thand lagna"],
+      "doctor": { "name": "Dr. J. K. Biswas", "phone": "+91 98300 XXXXX", "department": "General Medicine & Infectious Pathologies" },
+      "remedies": [
+        "Maintain optimized fluid dynamics by drinking 3-4 liters of ambient water or oral rehydration salt solutions.",
+        "Implement external tepid sponging across frontal and axillary dermatomes to optimize thermal regulation.",
+        "Observe strict metabolic rest intervals; avoid strenuous activities until oral temperatures hit baseline levels."
+      ],
+      "question": "How many days has the elevated thermal spike persisted, and do you experience concurrent shivering?"
+    },
+    "headache": {
+      "title": "Headache Consultation",
+      "keywords": ["headache", "hadache", "heache", "hedache", "headch", "sar dard", "sir dard", "sar me drd", "sir me dard", "migraine", "adhasisii"],
+      "doctor": { "name": "Dr. S. Yusuf Sir", "phone": "+91 94330 XXXXX", "department": "Neurology & Neurological Sciences" },
+      "remedies": [
+        "Isolate your sensory perimeter in a completely darkened, acoustic-free room to minimize symptom amplification.",
+        "Suspend blue-light exposure vectors immediately by turning off all computing/mobile phone display assets.",
+        "Apply micro-compressed localized cool packs directly onto the temporal paths to check vascular expansion bounds."
+      ],
+      "question": "Is the pulsing cephalic pressure limited to a localized single hemisphere or distributed globally?"
+    },
+    "stomach": {
+      "title": "Stomach Consultation",
+      "keywords": ["stomach pain", "stomach", "stomch", "pet dard", "pet me dard", "bloating", "gas problem", "acidity", "gastric", "pet kharab", "belly pain", "abdominal cramps"],
+      "doctor": { "name": "Dr. Amit Ghoshal", "phone": "+91 98311 XXXXX", "department": "Gastroenterology & Clinical Hepatology" },
+      "remedies": [
+        "Institute complete fluid diet adaptations; completely restrict acidic, high-lipid index, or heavy spicy foods.",
+        "Introduce warm non-caffeinated herbal extraction brews (e.g., plain ginger infusion) to mitigate bowel cramps.",
+        "Maintain upright axial posture parameters for 45 minutes post-ingestion to avoid lower esophageal reflux."
+      ],
+      "question": "Are you experiencing matching episodes of loose liquid bowel movements or extreme gastric bloating?"
+    },
+    "leg_pain": {
+      "title": "Leg Pain Consultation",
+      "keywords": ["leg pain", "legpain", "pair dard", "pair me dard", "thigh pain", "calf pain", "legs hurting", "guthno me dard", "knee pain"],
+      "doctor": { "name": "Dr. R. N. Sagar", "phone": "+91 91632 XXXXX", "department": "Orthopedics & Rheumatology Care Unit" },
+      "remedies": [
+        "Elevate lower extremities above heart plane bounds using orthopedic alignment positioning aids.",
+        "Refrain from sustained weight-bearing movements or continuous long-duration walking modules.",
+        "Apply gentle cryogenic therapy wraps onto the hyper-exerted muscular zones for 15-minute intervals."
+      ],
+      "question": "Is the discomfort localized predominantly within one leg or distributing across both lower limbs?"
+    },
+    "skin": {
+      "title": "Skin Condition Consultation",
+      "keywords": ["skin rash", "rash", "rashes", "itching", "itch", "khujli", "pimples", "pimple", "acne", "acne problem", "allergy on skin", "red spots", "dry skin", "pigmentation", "fungal"],
+      "doctor": { "name": "Dr. P. Skin Specialist", "phone": "+91 90070 XXXXX", "department": "Dermatology & Venereology Unit" },
+      "remedies": [
+        "Cleanse the targeted epidermal plane using standalone hypoallergenic non-alkaline standard soap elements.",
+        "Completely avoid topically applying untested cosmetic formulations or multi-chemical standard creams.",
+        "Wear light, aerated natural fiber garments to mitigate sudden friction-induced dermal flareups."
+      ],
+      "question": "Do you note matching surface alterations like raised fluid pustules, extreme dry flaking, or warm red borders?"
+    },
+    "chest_pain": {
+      "title": "Chest Discomfort Consultation",
+      "keywords": ["chest pain", "chestpain", "chast pain", "heart pain", "seene me dard", "seena dard", "heart pumping fast", "angina", "chest pressure"],
+      "doctor": { "name": "Dr. S. K. Heart Care", "phone": "+91 98308 XXXXX", "department": "Cardiology & Interventional Sciences" },
+      "remedies": [
+        "Immediately break off all operational movements; adopt a semi-reclined, low-stress seating position.",
+        "Loosen constricted structural dress elements around neck routes to optimize pulmonary airflow volumes.",
+        "Strict notice: Avoid any self-induced dynamic exercises or metabolic loading phases until base metrics stabilize."
+      ],
+      "question": "Does the internal tightness expand outward toward your shoulder path, jaw perimeter, or left arm tract?"
+    },
+    "cough": {
+      "title": "Respiratory Consultation",
+      "keywords": ["cough", "cogh", "cuf", "khansi", "khasi", "coughing", "dry cough", "balkaam", "sore throat", "gala kharab", "throat infection"],
+      "doctor": { "name": "Dr. A. K. Pal", "phone": "+91 93310 XXXXX", "department": "Pulmonology & Respiratory Medicine" },
+      "remedies": [
+        "Perform warm saline gargling arrays three times daily to soothe irritated pharyngeal membranes.",
+        "Maintain clean baseline environmental boundaries by avoiding heavy particulate matter or dust corridors.",
+        "Utilize optimal steam inhalation loops to hydrate internal upper bronchial paths."
+      ],
+      "question": "Is the throat irritation producing heavy structural mucus, or is it a completely dry, hacking cough loop?"
+    },
+    "vomiting": {
+      "title": "Nausea Consultation",
+      "keywords": ["vomiting", "vomit", "vomitg", "ultt", "ulti", "ulte", "nausea", "ji machlana", "feel like throwing up", "throwing up"],
+      "doctor": { "name": "Dr. Amit Ghoshal", "phone": "+91 98311 XXXXX", "department": "Gastroenterology Core Desk" },
+      "remedies": [
+        "Sip cool electrolytes or standard mineralized fluids continuously in small metric cycles to counter dehydration.",
+        "Avoid immediate integration of solid solid food matrices for 6 hours post severe emesis cycles.",
+        "Rest in a slight elevation posture profile to mitigate cyclic updates of persistent nausea loops."
+      ],
+      "question": "How many times have you vomited today, and are you noting parallel visual dizziness?"
+    },
+    "diabetes": {
+      "title": "Metabolic Consultation",
+      "keywords": ["diabetes", "diabtes", "sugar", "sugar disease", "high sugar", "madhumeh", "blood sugar", "glucose level", "constant urination"],
+      "doctor": { "name": "Dr. S. Poddar", "phone": "+91 98450 XXXXX", "department": "Endocrinology & Diabetology Metabolic Core" },
+      "remedies": [
+        "Enforce zero structural sugar inclusions; drop carbohydrate fractions down to low glycemic configurations.",
+        "Engage in programmatic aerobic walking for 30 minutes daily to assist regular vascular glucose clearout.",
+        "Maintain strict routine monitoring arrays for fasting and postprandial internal glycemic status outputs."
+      ],
+      "question": "Are you observing elevated recurring thrust loops, extreme fatigue, or peripheral foot tingling?"
+    },
+    "hypertension": {
+      "title": "Cardiovascular Consultation",
+      "keywords": ["hypertension", "bp high", "high bp", "blood pressure", "tension", "chakkan aana", "dizziness bp", "high blood pressure"],
+      "doctor": { "name": "Dr. S. K. Heart Care", "phone": "+91 98308 XXXXX", "department": "Cardiology & Hypertension Clinic" },
+      "remedies": [
+        "Restrict daily compound dietary sodium input structures strictly below 2 grams limit bounds.",
+        "Introduce relaxation breathing techniques to lower stress factor influences on arterial grids.",
+        "Log systolic and diastolic levels periodically before self-administering regular medicine tabs."
+      ],
+      "question": "Do you experience accompanying blur outputs inside your vision paths or occipital head tension vectors?"
+    },
+    "asthma": {
+      "title": "Pulmonary Attack Consultation",
+      "keywords": ["asthma", "asthma attack", "breathing issue", "saas fulna", "saans lene me taklif", "wheezing", "dama", "short breath", "chest tightness"],
+      "doctor": { "name": "Dr. A. K. Pal", "phone": "+91 93310 XXXXX", "department": "Pulmonology & Critical Care" },
+      "remedies": [
+        "Adopt clean structural sitting up profiles; ensure zero horizontal layouts during sudden respiratory strain.",
+        "Isolate yourself from immediate allergens like pet dander, micro aerosols, or cold air streams.",
+        "Keep standard emergency relief inhalation instruments accessible within active physical parameters."
+      ],
+      "question": "Is the respiratory wheezing continuous, and are you able to complete full sentences in a single breath?"
+    },
+    "anxiety": {
+      "title": "Mental Health Consultation",
+      "keywords": ["anxiety", "panic attack", "gabrhat", "gabrahat", "palpitation", "nervousness", "stress extreme", "panic feeling", "constant worry"],
+      "doctor": { "name": "Dr. N. K. Roy", "phone": "+91 98366 XXXXX", "department": "Psychiatry & Behavioral Sciences" },
+      "remedies": [
+        "Employ 4-7-8 cyclic somatic breathing structures to modulate acute vegetative nervous activation loops.",
+        "Isolate current thoughts by dropping operational tasks parameters down to zero immediately.",
+        "Limit systemic chemical stimulation inputs like caffeine, nicotine, or processed sugar frameworks."
+      ],
+      "question": "Is the persistent state of panic accompanied by high chest palpitation spikes or cold tremors?"
+    }
+  }
+}
