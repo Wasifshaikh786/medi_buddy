@@ -1,4 +1,5 @@
 # 🩺 MediBuddy – AI Healthcare Web Application
+> Full Stack MERN + Python based healthcare assistant with an interactive chatbot, user authentication, consultation history and responsive dashboard.
 
 ## 📖 Overview
 
@@ -8,12 +9,15 @@ MediBuddy is a full-stack healthcare web application developed using the MERN St
 
 ## ✨ Features
 
-- 🔐 User Authentication
-- 💬 AI-powered Chat Interface
-- 🩺 Symptom-based Assistance
+- 🔐 Secure User Authentication
+- 🤖 AI-powered Healthcare Chatbot
+- 💬 Interactive Consultation Chat
+- 📜 Chat History Management
+- 👤 User Profile Management
 - 📱 Responsive User Interface
-- ⚡ Fast and Secure APIs
-- 📂 MongoDB Database Integration
+- ⚡ REST API Integration
+- 🗄 MongoDB Database
+- 🩺 Symptom-based Healthcare Guidance
 
 ---
 
@@ -83,7 +87,41 @@ npm start
 ✅ Active Development
 
 ---
+## 📸 Project Screenshots
 
+### 🏠 Home Page
+
+![Home Page](assets/HomePage.jpg)
+
+---
+
+### 🔐 Login Page
+
+![Login Page](assets/LoginPage.jpg)
+
+---
+
+### 📝 Registration Page
+
+![Registration Page](assets/RegisterPage.jpg)
+
+---
+
+### 📊 User Dashboard
+
+![User Dashboard](assets/UserDashboard.jpg)
+
+---
+
+### 🤖 AI Chat
+
+![AI Chat](assets/UserChat.jpg)
+
+---
+
+### 💬 Chat History
+
+![Chat History](assets/ChatHistory.jpg)
 ## 👨‍💻 Developer
 
 **MD Wasif**
